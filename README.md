@@ -2,7 +2,7 @@
 
 # comethru for Gemini CLI
 
-Create and run events in your comethru workspace through a conversation. Build event drafts, configure tickets and registration, review changes, and approve publication. Manage guests and event operations using the permissions you choose.
+Create and run events in your comethru workspace through a conversation. Build event drafts, configure tickets, registration, and conference programs (abstracts, speakers, hotel room blocks, badges, and sponsors), review changes, and approve publication. Manage guests, contact details, parties, email/SMS/Dynamic Email campaigns, and event operations using the permissions you choose.
 
 ## Install
 
