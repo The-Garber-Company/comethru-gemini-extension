@@ -1,10 +1,18 @@
 <img src="assets/comethru.png" alt="comethru Apple app icon" width="128" height="128" />
 
-# comethru for Gemini CLI
+# comethru for Gemini
+
+> **Note:** Google sunset consumer and individual tiers of Gemini CLI on June 18, 2026 in favor of Antigravity CLI (`agy`). For current setup instructions across the **Gemini app**, **Gemini Enterprise**, and **Antigravity**, use the [comethru AI connectors guide](https://www.comethru.app/connectors) (`https://www.comethru.app/api/mcp`). This repository remains public for legacy enterprise Gemini CLI users and to host the comethru directory icon (`assets/comethru.png`).
 
 Create and run events in your comethru workspace through a conversation. Build event drafts, configure tickets, registration, and conference programs (abstracts, speakers, hotel room blocks, badges, and sponsors), review changes, and approve publication. Manage guests, contact details, parties, email/SMS/Dynamic Email campaigns, and event operations using the permissions you choose.
 
-## Install
+## Connect in Gemini, Gemini Enterprise, or Antigravity
+
+- **Setup guide:** [https://www.comethru.app/connectors](https://www.comethru.app/connectors)
+- **MCP server URL:** `https://www.comethru.app/api/mcp`
+- **Workspace settings:** [Settings → AI connectors](https://www.comethru.app/dashboard/users?tab=ai-connectors)
+
+## Legacy install (enterprise Gemini CLI)
 
 ```sh
 gemini extensions install https://github.com/The-Garber-Company/comethru-gemini-extension
@@ -24,7 +32,7 @@ Try: “Help me create an event in comethru. Ask me what you need, one question 
 
 Your assistant prepares changes for review before applying them. Publishing, messages, payments, refunds, deletion and access changes require specific approval. New events start with registration closed. Keep Gemini's tool confirmations enabled.
 
-The server checks the current workspace membership, role and selected scopes. Revoke access in [Account → Connectors](https://www.comethru.app/dashboard/connectors). Revocation stops future access; it does not delete information already received by your assistant.
+The server checks the current workspace membership, role and selected scopes. Revoke access in [Settings → AI connectors](https://www.comethru.app/dashboard/users?tab=ai-connectors). Revocation stops future access; it does not delete information already received by your assistant.
 
 Guest-list access may share attendee names, contact details and ticket/check-in status with your assistant. Never paste passwords, payment-card details or pass credentials into a chat. Provider verification and some device tasks use secure browser/device screens.
 
